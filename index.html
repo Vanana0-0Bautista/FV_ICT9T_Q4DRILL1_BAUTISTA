@@ -7,6 +7,71 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body>
+
+    <input type="text" class="form-control" id="kwh" placeholder="type here....">
+    <button class="btn btn-info" onclick="checkKwh()">Check</button>
+
+    <script>
+        function checkKwh() {
+            var kwh = document.getElementById("kwh").value;
+            let cat1 = "Lifeline Consumer";
+                if (isNaN(kwh) || kwh < 0) {
+                    alert("Please enter a valid number for kWh.");
+                }
+        
+
+        else if (kwh <= 100) {
+            alert(cat1 + "; You have a discounted rate.");
+        }
+
+
+        var kwh = document.getElementById("kwh").value;
+            let cat2 = "Low Consumption";
+                if (isNaN(kwh) || kwh < 0) {
+                    alert("Please enter a valid number for kWh.");
+                }
+        
+        else if (kwh <= 200) {
+            alert(cat2 + "; Normal residence rate.");
+        }
+
+         var kwh = document.getElementById("kwh").value;
+            let cat3 = "Average Consumption";
+                if (isNaN(kwh) || kwh < 0) {
+                    alert("Please enter a valid number for kWh.");
+                }
+        
+        else if (kwh <= 300) {
+            alert(cat3 + "; Typical electricity usage.");
+        }
+
+         var kwh = document.getElementById("kwh").value;
+            let cat4 = "High Consumption";
+                if (isNaN(kwh) || kwh < 0) {
+                    alert("Please enter a valid number for kWh.");
+                }
+        
+        else if (kwh <= 500) {
+            alert(cat4 + "; Higher electricity usage.");
+        }
+
+        var kwh = document.getElementById("kwh").value;
+            let cat5 = "Very High Consumption";
+                if (isNaN(kwh) || kwh < 0) {
+                    alert("Please enter a valid number for kWh.");
+                }
+        
+        else if (kwh >= 501) {
+            alert(cat5 + "; Heavy electricity users.");
+        }
+
+
+    }
+
+
+       
+
+    </script>
     
 </body>
 </html>
